@@ -1,1304 +1,9 @@
 # Mihomo-Verified Working Proxy Nodes (v2)
-# Tested: 2026-12-05 04:04:30
+# Tested: 2026-12-06 03:42:02
 # Test URL: http://www.gstatic.com/generate_204 | Timeout: 4000ms
-# Verified working: 116 / 236 sampled
-# Weighted estimate: ~244 / 414 total
+# Verified working: 146 / 248 sampled
+# Weighted estimate: ~263 / 410 total
 proxies:
-  - name: '🇺🇸 US #0025'
-    client-fingerprint: chrome
-    encryption: none
-    network: ws
-    port: 2053
-    server: 172.66.1.12
-    sub_tag: M003-260806
-    tls: true
-    type: vless
-    udp: true
-    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
-    ws-opts:
-      headers:
-        Host: vp21.cc.cd
-        User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
-          (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
-      path: /
-    xudp: true
-    packet-encoding: xudp
-    servername: vp21.cc.cd
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0010'
-    client-fingerprint: chrome
-    encryption: none
-    network: ws
-    port: 2087
-    server: 188.164.248.81
-    sub_tag: B007-260618
-    tls: true
-    type: vless
-    udp: true
-    uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
-    ws-opts:
-      headers:
-        Host: whitecreeper.pages.dev
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/31.0.1650.57 Safari/537.36
-      path: /proxyip=ProxyIP.SG.CMLiussss.Net
-    xudp: true
-    packet-encoding: xudp
-    servername: whitecreeper.pages.dev
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0031'
-    password: 'null'
-    port: 9002
-    server: 138.199.35.214
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    username: 'null'
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0026'
-    password: 'null'
-    port: 9002
-    server: 138.199.35.198
-    skip-cert-verify: true
-    sub_tag: P002-260618
-    tls: true
-    type: http
-    username: 'null'
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0008'
-    alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    password: vP!XvZBNdw.e*ddSgmH!
-    port: 2096
-    server: 104.19.9.47
-    skip-cert-verify: false
-    sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
-    sub_tag: M003-260806
-    type: trojan
-    udp: true
-    ws-opts:
-      headers:
-        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/65.0.3325.162 Safari/537.36
-      path: /tr/lqCTAonDgcErIZylZuNyy
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0008'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 82.38.31.220
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇮🇹 IT #0034'
-    type: ss
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: nodeclash.com
-  - name: '🇮🇹 IT #0116'
-    type: ss
-    server: 202.50.253.54
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-    _source: stairnode.com
-  - name: '🇮🇹 IT #0042'
-    type: ss
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: nodeclash.com
-  - name: '🇯🇵 JP #0003'
-    cipher: aes-256-gcm
-    password: '123456'
-    port: 5555
-    server: 8.216.18.167
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇱🇹 LT #0002'
-    cipher: aes-256-cfb
-    password: JCJpbRbQZNw9XFZG
-    port: 9078
-    server: 195.238.126.20
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0128'
-    type: vless
-    server: 104.19.45.16
-    port: 2096
-    uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-    udp: true
-    tls: true
-    servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-    sni: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /novels/torrent/teacher/pasargadco
-      headers:
-        Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
-    _source: mibei77.com
-  - name: '🇺🇸 US #0002'
-    client-fingerprint: chrome
-    network: ws
-    port: 2087
-    server: 103.116.7.100
-    sub_tag: M003-260806
-    tls: true
-    type: vless
-    udp: true
-    uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
-    ws-opts:
-      headers:
-        Host: proxy-1cu.pages.dev
-        User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
-          (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
-      path: /
-    xudp: true
-    packet-encoding: xudp
-    servername: proxy-1cu.pages.dev
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0010'
-    client-fingerprint: chrome
-    network: ws
-    password: 19877587-ed94-4033-88cd-4ac50a5e8718
-    port: 443
-    server: 104.16.148.5
-    skip-cert-verify: false
-    sni: dimskiee.biz.id
-    sub_tag: C002-260622
-    type: trojan
-    udp: true
-    ws-opts:
-      headers:
-        User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-      path: /WangCai-8
-    _source: clashnode.cc
-  - name: '🇪🇸 ES #0002'
-    cipher: aes-256-cfb
-    password: a3GFYt36Sm82Vys9
-    port: 9000
-    server: 5.188.181.201
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇸🇪 SE #0005'
-    type: vless
-    server: 31.57.211.76
-    port: 8443
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: thumbs.larchstatic.com
-    sni: thumbs.larchstatic.com
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8
-      short-id: 441f606393768ae4
-    _source: mibei77.com
-  - name: '🇺🇸 US #0134'
-    type: trojan
-    server: 104.16.148.5
-    port: 443
-    password: 19877587-ed94-4033-88cd-4ac50a5e8718
-    udp: true
-    tls: true
-    servername: dimskiee.biz.id
-    sni: dimskiee.biz.id
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /WangCai-8
-    _source: mibei77.com
-  - name: '🇳🇱 NL #0026'
-    type: vless
-    server: 94.228.222.89
-    port: 443
-    uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: key-master-saver.com
-    sni: key-master-saver.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-      short-id: 1c3e8241a8743df9
-    _source: mibei77.com
-  - name: '🇺🇸 US #0019'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 38.107.226.140
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0014'
-    type: hysteria2
-    server: cn2.jp.fastline0927.com
-    port: 443
-    password: h_JYIv3UPQtWnndOyzshsUNJ
-    udp: true
-    servername: cn2.jp.fastline0927.com
-    sni: cn2.jp.fastline0927.com
-    skip-cert-verify: false
-    _source: mibei77.com
-  - name: '🇺🇸 US #0140'
-    type: vmess
-    server: 104.18.42.163
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    cipher: auto
-    alterId: 0
-    tls: true
-    servername: guanwang.awsno.com
-    sni: guanwang.awsno.com
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-    _source: oneclash.cc
-  - name: '🇳🇱 NL #0004'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 82.38.31.184
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇮🇹 IT #0031'
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: nodeclash.com
-  - name: '🇮🇹 IT #0044'
-    type: ss
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: nodeclash.com
-  - name: '🇺🇸 US #0011'
-    alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-    port: 443
-    server: 104.21.79.17
-    skip-cert-verify: false
-    sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-    sub_tag: M003-260806
-    type: trojan
-    udp: true
-    ws-opts:
-      headers:
-        User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
-      path: /tr/xgIpW572ghv1vWk0aW9
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-    _source: clashnode.cc
-  - name: '🇫🇷 FR #0001'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 79.137.99.183
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0013'
-    password: None
-    port: 9443
-    server: 154.47.25.78
-    skip-cert-verify: true
-    sub_tag: K001-260618
-    tls: true
-    type: http
-    username: ''
-    udp: true
-    _source: clashnode.cc
-  - name: '🇩🇪 DE #0036'
-    type: vless
-    server: 185.134.203.106
-    port: 443
-    udp: true
-    uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-    tls: true
-    servername: api.vk.me
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-      short-id: db04ce8bdb8900f1
-    flow: xtls-rprx-vision
-    _source: wanzhuanmi.com
-  - name: '🇳🇱 NL #0011'
-    password: 'null'
-    port: 443
-    server: 5.255.118.82
-    skip-cert-verify: true
-    sub_tag: P002-260618
-    tls: true
-    type: http
-    username: 'null'
-    udp: true
-    _source: clashnode.cc
-  - name: '🇮🇹 IT #0064'
-    type: ss
-    server: 202.50.253.27
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: nodeclash.com
-  - name: '🇺🇸 US #0121'
-    type: vless
-    server: thumbs.plumstatic.com
-    port: 443
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    udp: true
-    tls: true
-    servername: thumbs.plumstatic.com
-    sni: thumbs.plumstatic.com
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /ws
-    _source: mibei77.com
-  - name: '🇱🇻 LV #0001'
-    cipher: aes-256-cfb
-    password: 45xgMgm386pjWjTx
-    port: 9082
-    server: 185.135.86.175
-    sub_tag: X001-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0036'
-    type: vmess
-    server: 188.114.99.137
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    cipher: auto
-    alterId: 0
-    tls: true
-    servername: guanwang.awsno.com
-    sni: guanwang.awsno.com
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-    _source: clashnode.cc
-  - name: '🇷🇺 RU #0025'
-    type: vless
-    server: nl.alpheratzz.org
-    port: 8443
-    uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: api-v1-6b10251e.vmagnum.win
-    sni: api-v1-6b10251e.vmagnum.win
-    skip-cert-verify: false
-    _source: mibei77.com
-  - name: '🇨🇦 CA #0002'
-    alterId: 0
-    cipher: auto
-    network: raw
-    port: 18000
-    server: 134.195.196.211
-    skip-cert-verify: false
-    sub_tag: A004-260618
-    tls: false
-    type: vmess
-    udp: true
-    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-    xudp: true
-    packet-encoding: xudp
-    servername: /?telegram---mehrosaboran
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0124'
-    type: vless
-    server: pub.plumstatic.com
-    port: 443
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    udp: true
-    tls: true
-    servername: pub.plumstatic.com
-    sni: pub.plumstatic.com
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /ws
-    _source: mibei77.com
-  - name: '🇱🇺 LU #0002'
-    port: 443
-    server: 185.221.132.242
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0030'
-    alpn:
-    - http/1.1
-    client-fingerprint: android
-    network: xhttp
-    port: 443
-    server: ddddddd.260920-1.kdns.fr
-    sub_tag: K001-260618
-    tls: true
-    type: vless
-    udp: true
-    uuid: da988d4c-540f-4719-896e-a878812bad69
-    xhttp-opts:
-      host: ddddddd.260920-1.kdns.fr
-      mode: auto
-      path: /NgInAz8EvgxBHueA9ne8tqLzLX
-    servername: ddddddd.260920-1.kdns.fr
-    _source: clashnode.cc
-  - name: '🇩🇪 DE #0021'
-    type: ss
-    server: 47.254.128.109
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: nodeclash.com
-  - name: '🇮🇹 IT #0117'
-    type: ss
-    server: 202.50.253.72
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-    _source: stairnode.com
-  - name: '🇩🇪 DE #0052'
-    type: ss
-    server: 63.181.34.29
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: mibei77.com
-  - name: '🇩🇪 DE #0003'
-    cipher: rc4-md5
-    password: 14fFPrbezE3HDZzsMOr6
-    port: 8080
-    server: 169.150.210.233
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇮🇹 IT #0052'
-    type: ss
-    server: 202.50.253.63
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: nodeclash.com
-  - name: '🇺🇸 US #0103'
-    type: vless
-    server: 172.64.149.88
-    port: 443
-    uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
-    udp: true
-    tls: true
-    servername: top-e4s.pages.dev
-    sni: top-e4s.pages.dev
-    skip-cert-verify: false
-    client-fingerprint: unsafe
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: top-e4s.pages.dev
-    _source: freev2raynode.com
-  - name: '🇺🇸 US #0007'
-    client-fingerprint: chrome
-    network: ws
-    port: 443
-    server: 172.67.128.201
-    sub_tag: M003-260806
-    tls: true
-    type: vless
-    udp: true
-    uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
-    ws-opts:
-      headers:
-        Host: ld.235231.xyz
-        User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1713 Build/MRA58K) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
-      path: /
-    xudp: true
-    packet-encoding: xudp
-    servername: ld.235231.xyz
-    _source: clashnode.cc
-  - name: '🇩🇪 DE #0057'
-    type: ss
-    server: 107.151.141.238
-    port: 443
-    password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: mibei77.com
-  - name: '🇮🇹 IT #0089'
-    type: ss
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: freev2raynode.com
-  - name: '🇳🇱 NL #0002'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 82.38.31.191
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0004'
-    alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    network: ws
-    port: 443
-    server: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-    sub_tag: M003-260806
-    tls: true
-    type: vless
-    udp: true
-    uuid: ac532d5e-2b9c-45a2-85df-37b3b74cffde
-    ws-opts:
-      headers:
-        Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-        User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/70.0.3538.77 Safari/537.36
-      path: /9dffa10cc2d3b317
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-    xudp: true
-    packet-encoding: xudp
-    servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
-    _source: clashnode.cc
-  - name: '🇹🇼 TW #0001'
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 1443
-    server: twmoon1-cdn-route.couldflare-cdn.com
-    skip-cert-verify: false
-    sub_tag: M001-260618
-    tls: true
-    type: http
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
-    udp: true
-    sni: twmoon1-cdn-route.couldflare-cdn.com
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0027'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 172.111.36.123
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0005'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 82.38.31.215
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0012'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 82.38.31.203
-    sub_tag: A003-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇩🇪 DE #0031'
-    type: ss
-    server: 47.254.149.216
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: freev2raynode.com
-  - name: '🇫🇷 FR #0014'
-    type: vless
-    server: 196.242.3.9
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-    tls: true
-    servername: 3eee18g.es7.h1clayd.click
-    sni: 3eee18g.es7.h1clayd.click
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM
-      short-id: bcdf2f17d7371e1c
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 014330a0bc49
-    _source: mibei77.com
-  - name: '🇺🇸 US #0117'
-    type: vless
-    server: 172.96.192.167
-    port: 8443
-    uuid: 8bb77b5e-1570-403f-b83c-829c4e455f77
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-    sni: www.cloudflare.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: c00UqbEvKwmOxuFrUDwtDUc_pkaSWIJdnNB9oR4j_WU
-      short-id: c9de415d4fbfe49f
-    _source: mibei77.com
-  - name: '🇫🇮 FI #0007'
-    type: trojan
-    server: 31.77.138.33
-    port: 443
-    password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
-    udp: true
-    tls: true
-    servername: fl.global-cdn.org
-    sni: fl.global-cdn.org
-    skip-cert-verify: false
-    alpn:
-    - h2
-    client-fingerprint: firefox
-    network: grpc
-    grpc-opts:
-      grpc-service-name: ajv
-    _source: mibei77.com
-  - name: '🇩🇪 DE #0038'
-    type: vless
-    server: 153.56.231.249
-    port: 443
-    udp: true
-    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-    tls: true
-    servername: b1fca7g.pl11.hopnode.icu
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-      short-id: 761e084bfa7e0c78
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 9de69a52a650
-    _source: stairnode.com
-  - name: '🇺🇸 US #0126'
-    type: vless
-    server: cdn.plumstatic.com
-    port: 443
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    udp: true
-    tls: true
-    servername: cdn.plumstatic.com
-    sni: cdn.plumstatic.com
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /ws
-    _source: mibei77.com
-  - name: '🇭🇰 HK #0010'
-    type: vless
-    server: 191.223.39.104
-    port: 443
-    uuid: 55a1bc37-588f-44df-8cdb-a99800062343
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: www.17173.com
-    sni: www.17173.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-      short-id: c6b71ca78e0b8edf
-    _source: mibei77.com
-  - name: '🇭🇰 HK #0007'
-    type: vmess
-    server: 47.244.120.197
-    port: 23026
-    uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-    alterId: 0
-    cipher: auto
-    udp: true
-    network: ws
-    ws-opts:
-      path: /arki
-      headers:
-        Host: 47.244.120.197
-    _source: wanzhuanmi.com
-  - name: '🇺🇸 US #0001'
-    encryption: none
-    network: ws
-    port: 80
-    server: 104.21.227.134
-    sub_tag: M003-260806
-    type: vless
-    udp: true
-    uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
-    ws-opts:
-      headers:
-        Host: elenaaaaaaaaaa.cloudns.pro
-        User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-      path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-    xudp: true
-    packet-encoding: xudp
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0006'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 82.38.31.180
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0017'
-    password: None
-    port: 9443
-    server: 38.95.111.226
-    skip-cert-verify: true
-    sub_tag: K001-260618
-    tls: true
-    type: http
-    username: ''
-    udp: true
-    _source: clashnode.cc
-  - name: '🇬🇧 GB #0002'
-    cipher: aes-128-gcm
-    password: shadowsocks
-    port: 443
-    server: 141.98.101.179
-    sub_tag: M001-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0104'
-    type: vless
-    server: 172.64.152.19
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: false
-    client-fingerprint: unsafe
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-    _source: freev2raynode.com
-  - name: '🇺🇸 US #0125'
-    type: vless
-    server: cdn2.plumstatic.com
-    port: 443
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-    udp: true
-    tls: true
-    servername: cdn2.plumstatic.com
-    sni: cdn2.plumstatic.com
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /ws
-    _source: mibei77.com
-  - name: '🇺🇸 US #0034'
-    type: vmess
-    server: 172.67.190.164
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    cipher: auto
-    alterId: 0
-    tls: true
-    servername: guanwang.awsno.com
-    sni: guanwang.awsno.com
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-    _source: clashnode.cc
-  - name: '🇹🇼 TW #0021'
-    type: hysteria2
-    server: sky1.tw.fastline0927.com
-    port: 443
-    password: YlijfGmWucFyK7CWFSvhzNw9
-    udp: true
-    servername: sky1.tw.fastline0927.com
-    sni: sky1.tw.fastline0927.com
-    skip-cert-verify: false
-    _source: mibei77.com
-  - name: '🇩🇪 DE #0004'
-    client-fingerprint: firefox
-    encryption: none
-    network: ws
-    port: 2096
-    server: 191.217.215.228
-    sub_tag: M003-260806
-    tls: true
-    type: vless
-    udp: true
-    uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-    ws-opts:
-      headers:
-        Host: st3b6e5.rumedia-cdn.com
-        User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
-      path: /cdn/v3/live
-    xudp: true
-    packet-encoding: xudp
-    servername: st3b6e5.rumedia-cdn.com
-    _source: clashnode.cc
-  - name: '🇪🇸 ES #0014'
-    type: vless
-    server: mcsp.67resserv67.info
-    port: 443
-    uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: mcsp.67resserv67.info
-    sni: mcsp.67resserv67.info
-    skip-cert-verify: false
-    client-fingerprint: ios
-    reality-opts:
-      public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
-      short-id: 29455a3a790acbd0
-    _source: mibei77.com
-  - name: '🇬🇧 GB #0001'
-    network: tcp
-    port: 4443
-    server: 57.129.131.200
-    sub_tag: A004-260618
-    type: vless
-    udp: true
-    uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-    xudp: true
-    packet-encoding: xudp
-    servername: 57.129.131.200
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0028'
-    password: ''
-    port: 9002
-    server: 138.199.35.196
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-    udp: true
-    _source: clashnode.cc
-  - name: '🇨🇦 CA #0006'
-    client-fingerprint: chrome
-    encryption: none
-    network: ws
-    port: 2096
-    server: saas.sin.fan
-    sub_tag: B007-260618
-    tls: true
-    type: vless
-    udp: true
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    ws-opts:
-      headers:
-        Host: vp8.1145678.xyz
-        User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
-      path: /p
-    xudp: true
-    packet-encoding: xudp
-    servername: vp8.1145678.xyz
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0001'
-    password: 'null'
-    port: 9002
-    server: 84.17.47.126
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    username: 'null'
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0084'
-    type: vless
-    server: 104.17.136.102
-    port: 2087
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-    udp: true
-    tls: true
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: rezanoori4295.pages.dev
-    _source: nodeclash.com
-  - name: '🇱🇺 LU #0001'
-    password: None
-    port: 9443
-    server: 185.221.132.226
-    skip-cert-verify: true
-    sub_tag: P002-260618
-    tls: true
-    type: http
-    udp: true
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0007'
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-    port: 8080
-    server: 82.38.31.49
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇩🇪 DE #0001'
-    alterId: '0'
-    cipher: auto
-    network: tcp
-    port: 1270
-    server: 193.108.119.87
-    skip-cert-verify: false
-    sub_tag: K001-260618
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    packet-encoding: xudp
-    servername: xmfhlpy.com
-    _source: clashnode.cc
-  - name: '🇱🇹 LT #0001'
-    cipher: aes-256-cfb
-    password: y9VURyNzJWNRYEGQ
-    port: 9008
-    server: 195.238.126.20
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇨🇦 CA #0016'
-    type: trojan
-    server: 188.114.96.3
-    port: 2096
-    password: vP!XvZBNdw.e*ddSgmH!
-    udp: true
-    tls: true
-    servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-    sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-    skip-cert-verify: false
-    alpn:
-    - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /tr/ZFttmjSqvda5ohOQ?ed=2560
-    _source: mibei77.com
-  - name: '🇪🇸 ES #0013'
-    type: vless
-    server: 145.249.109.248
-    port: 443
-    uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: mcsp.67resserv67.info
-    sni: mcsp.67resserv67.info
-    skip-cert-verify: false
-    client-fingerprint: ios
-    reality-opts:
-      public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
-      short-id: 29455a3a790acbd0
-    _source: mibei77.com
-  - name: '🇺🇸 US #0005'
-    alterId: '0'
-    cipher: auto
-    network: tcp
-    port: 18000
-    server: 38.110.1.246
-    skip-cert-verify: false
-    sub_tag: S004-260618
-    tls: false
-    type: vmess
-    udp: true
-    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-    xudp: true
-    packet-encoding: xudp
-    servername: community.fastly.steamstatic.com
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0120'
-    type: vless
-    server: www.vmware.com
-    port: 2087
-    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-    udp: true
-    tls: true
-    servername: v7-e4v.pages.dev
-    sni: v7-e4v.pages.dev
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: v7-e4v.pages.dev
-    _source: mibei77.com
-  - name: '🇯🇵 JP #0001'
-    client-fingerprint: chrome
-    network: ws
-    port: 4798
-    server: 107.191.53.86
-    sub_tag: A004-260618
-    tls: true
-    type: vless
-    udp: true
-    uuid: 1fa79462-3a93-43f6-86b5-82c1536203df
-    ws-opts:
-      headers:
-        Host: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
-        User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; ANE-LX3 Build/HUAWEIANE-LX3)
-          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
-      path: /@Marisa_kristi
-    xudp: true
-    packet-encoding: xudp
-    servername: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0101'
-    type: vless
-    server: 104.18.42.98
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-    _source: freev2raynode.com
-  - name: '🇩🇪 DE #0059'
-    type: vless
-    server: static.54.132.13.49.clients.your-server.de
-    port: 8443
-    uuid: 67eb8624-ff09-40d1-aaab-b514fc1e638a
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: static.54.132.13.49.clients.your-server.de
-    sni: static.54.132.13.49.clients.your-server.de
-    skip-cert-verify: false
-    alpn:
-    - h2
-    - http/1.1
-    client-fingerprint: chrome
-    _source: mibei77.com
-  - name: '🇩🇪 DE #0053'
-    type: vless
-    server: static.224.138.28.2.clients.your-server.de
-    port: 8443
-    uuid: 67eb8624-ff09-40d1-aaab-b514fc1e638a
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: static.224.138.28.2.clients.your-server.de
-    sni: static.224.138.28.2.clients.your-server.de
-    skip-cert-verify: false
-    alpn:
-    - h2
-    - http/1.1
-    client-fingerprint: chrome
-    _source: mibei77.com
-  - name: '🇰🇷 KR #0005'
-    type: vless
-    server: kd1.kr.fastline0927.com
-    port: 443
-    uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: erp.earsheen.com
-    sni: erp.earsheen.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-      short-id: 0a8811f9c2090394
-    _source: mibei77.com
-  - name: '🇩🇪 DE #0025'
-    type: vless
-    server: 71b840t.de7.h1clayd.click
-    port: 443
-    uuid: 26843758-24de-4f76-b5d0-624038e353c4
-    udp: true
-    tls: true
-    servername: 71b840t.de7.h1clayd.click
-    sni: 71b840t.de7.h1clayd.click
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-      short-id: e572b6579ea525d4
-    _source: freev2raynode.com
-  - name: '🇱🇹 LT #0003'
-    type: vless
-    server: 89.40.0.183
-    port: 443
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-    udp: true
-    tls: true
-    servername: bdc5a0t.lt3.h1clayd.click
-    sni: bdc5a0t.lt3.h1clayd.click
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-      short-id: 0b7a02ad3ef5b4e3
-    _source: freev2raynode.com
-  - name: '🇩🇪 DE #0060'
-    type: ss
-    server: 47.254.183.65
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: mibei77.com
-  - name: '🇫🇷 FR #0009'
-    type: vless
-    server: 196.242.3.9
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    udp: true
-    tls: true
-    servername: c12d96t.es7.h1clayd.click
-    sni: c12d96t.es7.h1clayd.click
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
-      short-id: 81aa48dc17a132ee
-    _source: mibei77.com
-  - name: '🇩🇪 DE #0061'
-    type: vless
-    server: 46.247.109.135
-    port: 443
-    uuid: e5827b6d-aa77-4ab8-a670-24193cfd1ec5
-    udp: true
-    tls: true
-    servername: graff.cosmograff.com
-    sni: graff.cosmograff.com
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ
-    _source: mibei77.com
-  - name: '🇺🇸 US #0119'
-    type: vless
-    server: 172.67.156.147
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-    _source: mibei77.com
-  - name: '🇨🇦 CA #0003'
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-    port: 5601
-    server: 51.222.155.113
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
   - name: '🇺🇸 US #0016'
     client-fingerprint: firefox
     network: ws
@@ -1339,27 +44,539 @@ proxies:
     packet-encoding: xudp
     servername: proxy-34l.pages.dev
     _source: clashnode.cc
-  - name: '🇨🇷 CR #0001'
+  - name: '🇺🇸 US #0035'
+    type: vmess
+    server: 104.18.42.163
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    cipher: auto
+    alterId: 0
+    tls: true
+    servername: guanwang.awsno.com
+    sni: guanwang.awsno.com
     client-fingerprint: chrome
     network: ws
-    port: 2096
-    server: 190.93.244.166
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0019'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 38.107.226.140
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0027'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 172.111.36.123
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0034'
+    type: vmess
+    server: 172.67.190.164
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    cipher: auto
+    alterId: 0
+    tls: true
+    servername: guanwang.awsno.com
+    sni: guanwang.awsno.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0003'
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    port: 8080
+    server: 169.150.210.233
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0013'
+    password: None
+    port: 9443
+    server: 154.47.25.78
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    username: ''
+    udp: true
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0043'
+    type: ss
+    server: 89.127.4.161
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+    udp: true
+    _source: stairnode.com
+  - name: '🇫🇷 FR #0001'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 79.137.99.183
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇳🇱 NL #0003'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.205
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0022'
+    type: ss
+    server: 47.254.128.109
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇩🇪 DE #0039'
+    type: ss
+    server: 47.254.149.216
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+    _source: stairnode.com
+  - name: '🇬🇧 GB #0002'
+    cipher: aes-128-gcm
+    password: shadowsocks
+    port: 443
+    server: 141.98.101.179
+    sub_tag: M001-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0025'
+    type: vless
+    server: 71b840t.de7.h1clayd.click
+    port: 443
+    uuid: 26843758-24de-4f76-b5d0-624038e353c4
+    udp: true
+    tls: true
+    servername: 71b840t.de7.h1clayd.click
+    sni: 71b840t.de7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+      short-id: e572b6579ea525d4
+    _source: freev2raynode.com
+  - name: '🇺🇸 US #0113'
+    type: vless
+    server: 104.17.22.231
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: 33333.bpjp2027.top
+    sni: 33333.bpjp2027.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: 33333.bpjp2027.top
+    _source: mibei77.com
+  - name: '🇺🇸 US #0023'
+    network: ws
+    port: 80
+    server: support.zoom.us
+    sub_tag: A004-260618
+    type: vless
+    udp: true
+    uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+    ws-opts:
+      headers:
+        Host: sg2.encryzon.com
+        User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; CPH1607 Build/MMB29M; wv) AppleWebKit/537.36
+          (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0110'
+    type: vless
+    server: www.vmware.com
+    port: 2087
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+    udp: true
+    tls: true
+    servername: v7-e4v.pages.dev
+    sni: v7-e4v.pages.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: v7-e4v.pages.dev
+    _source: mibei77.com
+  - name: '🇦🇹 AT #0001'
+    client-fingerprint: chrome
+    encryption: none
+    network: ws
+    port: 443
+    server: 62.83.11.210
+    sub_tag: B004-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    ws-opts:
+      headers:
+        Host: v1n4.11676767.xyz
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.102 Safari/537.36
+      path: /pdf/out.html
+    xudp: true
+    packet-encoding: xudp
+    servername: v1n4.11676767.xyz
+    _source: clashnode.cc
+  - name: '🇳🇱 NL #0025'
+    type: vless
+    server: 94.228.222.89
+    port: 443
+    udp: true
+    uuid: 792adb6f-cf3d-0001-92a7-018295ec24e6
+    tls: true
+    servername: key-master-saver.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+      short-id: 1c3e8241a8743df9
+    flow: xtls-rprx-vision
+    _source: stairnode.com
+  - name: '🇯🇵 JP #0014'
+    type: vless
+    server: 138.2.44.32
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.tkgogocsgo.top
+    sni: eeeccc.tkgogocsgo.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.tkgogocsgo.top
+    _source: mibei77.com
+  - name: '🇮🇹 IT #0018'
+    type: ss
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇺🇸 US #0007'
+    client-fingerprint: chrome
+    network: ws
+    port: 443
+    server: 172.67.128.201
     sub_tag: M003-260806
     tls: true
     type: vless
     udp: true
-    uuid: b2853d19-fada-44dc-8d44-967d1af122e0
+    uuid: 65d3f9b3-d289-4a8e-9c87-90bba156de30
     ws-opts:
       headers:
-        Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
-        User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-      path: /eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=
+        Host: ld.235231.xyz
+        User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1713 Build/MRA58K) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+      path: /
     xudp: true
     packet-encoding: xudp
-    servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+    servername: ld.235231.xyz
     _source: clashnode.cc
-  - name: '🇺🇸 US #0108'
+  - name: '🇺🇸 US #0105'
+    type: vless
+    server: aisplay.ais.co.th
+    port: 80
+    udp: true
+    uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+    network: ws
+    ws-opts:
+      path: /zaya
+      headers:
+        Host: d18hybc8il36ui.cloudfront.net
+    _source: wanzhuanmi.com
+  - name: '🇺🇸 US #0086'
+    type: vless
+    server: 172.67.74.177
+    port: 2083
+    uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+    udp: true
+    tls: true
+    servername: edge.yzkvm.top
+    sni: edge.yzkvm.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: edge.yzkvm.top
+    _source: nodeclash.com
+  - name: '🇩🇪 DE #0047'
+    type: trojan
+    server: 165.22.87.79
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: 0o3vr2n5k2.bpuk2026.top
+    sni: 0o3vr2n5k2.bpuk2026.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: 0o3vr2n5k2.bpuk2026.top
+    _source: mibei77.com
+  - name: '🇳🇱 NL #0001'
+    password: 'null'
+    port: 9002
+    server: 84.17.47.126
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    username: 'null'
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0001'
+    encryption: none
+    network: ws
+    port: 80
+    server: 104.21.227.134
+    sub_tag: M003-260806
+    type: vless
+    udp: true
+    uuid: 0991a0c4-0ee5-4213-af89-7ad589f853f3
+    ws-opts:
+      headers:
+        Host: elenaaaaaaaaaa.cloudns.pro
+        User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-G570M Build/NRD90M) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+      path: /ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY----ELiV2-RAY
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    xudp: true
+    packet-encoding: xudp
+    _source: clashnode.cc
+  - name: '🇱🇺 LU #0002'
+    port: 443
+    server: 185.221.132.242
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0025'
+    client-fingerprint: chrome
+    encryption: none
+    network: ws
+    port: 2053
+    server: 172.66.1.12
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+    ws-opts:
+      headers:
+        Host: vp21.cc.cd
+        User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
+          (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: vp21.cc.cd
+    _source: clashnode.cc
+  - name: '🇷🇴 RO #0001'
+    password: 'null'
+    port: 9002
+    server: 193.176.84.36
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    username: 'null'
+    udp: true
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0045'
+    type: hysteria2
+    server: 48.102.142.245
+    port: 443
+    password: 96c05d38-f509-4968-8970-4a11918983ec
+    udp: true
+    servername: fi-reserv.alderfield.apruxdomain.xyz
+    sni: fi-reserv.alderfield.apruxdomain.xyz
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🇺🇸 US #0084'
+    type: vless
+    server: 104.17.136.102
+    port: 2087
+    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+    udp: true
+    tls: true
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: rezanoori4295.pages.dev
+    _source: nodeclash.com
+  - name: '🇳🇱 NL #0005'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.215
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇫🇷 FR #0002'
+    network: ws
+    port: 443
+    server: 185.193.29.123
+    skip-cert-verify: false
+    sub_tag: Q001-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+    ws-opts:
+      headers:
+        Host: notls.lukongtou.eu.org
+      path: /Telegram-WangCai2🇨🇳
+    servername: notls.lukongtou.eu.org
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0109'
+    type: ss
+    server: 202.50.253.54
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+    _source: wanzhuanmi.com
+  - name: '🇨🇦 CA #0003'
+    cipher: aes-256-gcm
+    password: Y6R9pAtvxxzmGC
+    port: 5601
+    server: 51.222.155.113
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇨🇦 CA #0002'
+    alterId: 0
+    cipher: auto
+    network: raw
+    port: 18000
+    server: 134.195.196.211
+    skip-cert-verify: false
+    sub_tag: A004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: /?telegram---mehrosaboran
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0114'
+    type: ss
+    server: 202.50.253.81
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+    _source: stairnode.com
+  - name: '🇳🇱 NL #0004'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.184
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0036'
+    type: vmess
+    server: 188.114.99.137
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    cipher: auto
+    alterId: 0
+    tls: true
+    servername: guanwang.awsno.com
+    sni: guanwang.awsno.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0005'
+    client-fingerprint: chrome
+    network: ws
+    port: 4443
+    server: 178.105.133.160
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: 298f220e-4cb6-4c13-8f20-c3b338bd923a
+    ws-opts:
+      headers:
+        Host: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+        User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-J700M Build/MMB29K) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+      path: /@Marisa_kristi
+    xudp: true
+    packet-encoding: xudp
+    servername: 3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0055'
+    type: ss
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇺🇸 US #0107'
     type: vless
     server: vless3.gem-audio2.us.ci
     port: 443
@@ -1373,53 +590,26 @@ proxies:
     ws-opts:
       path: /fp=chrome
     _source: mibei77.com
-  - name: '🇺🇸 US #0029'
-    port: 443
-    server: 137.175.22.84
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0003'
-    cipher: chacha20-ietf-poly1305
-    password: k1dBOmOB4oqi7Ump37a1bQ
-    port: 8080
-    server: 82.38.31.205
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇮🇹 IT #0067'
-    type: ss
-    server: 202.50.253.18
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: nodeclash.com
-  - name: '🇯🇵 JP #0013'
+  - name: '🇰🇷 KR #0005'
     type: vless
-    server: se1.jp.fastline0927.com
+    server: 54.116.249.102
     port: 443
-    uuid: 7858b795-6585-4b85-974b-2130209d16a8
-    flow: xtls-rprx-vision
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
     udp: true
     tls: true
-    servername: www.hhgaa.cc
-    sni: www.hhgaa.cc
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
     skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
-      short-id: c5967a84c78d02d3
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
     _source: mibei77.com
-  - name: '🇺🇸 US #0020'
+  - name: '🇺🇸 US #0017'
     password: None
     port: 9443
-    server: 23.169.224.34
+    server: 38.95.111.226
     skip-cert-verify: true
     sub_tag: K001-260618
     tls: true
@@ -1427,69 +617,614 @@ proxies:
     username: ''
     udp: true
     _source: clashnode.cc
-  - name: '🇹🇼 TW #0020'
+  - name: '🇺🇸 US #0111'
     type: vless
-    server: sky1.tw.fastline0927.com
-    port: 443
-    uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-    flow: xtls-rprx-vision
+    server: 104.19.45.16
+    port: 2096
+    uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
     udp: true
     tls: true
-    servername: www.apple.com
-    sni: www.apple.com
+    servername: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    sni: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /novels/torrent/teacher/pasargadco
+      headers:
+        Host: sayna-marazazian-try3324xyzcvbsfdg.pages.dev
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0050'
+    type: trojan
+    server: 152.89.106.156
+    port: 2087
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: hkk-2-8hhh.ccc3cosmo.top
+    sni: hkk-2-8hhh.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: safari
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: hkk-2-8hhh.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇨🇦 CA #0019'
+    type: vless
+    server: 162.159.198.1
+    port: 443
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+    udp: true
+    tls: true
+    servername: v6-95o.pages.dev
+    sni: v6-95o.pages.dev
     skip-cert-verify: false
     client-fingerprint: chrome
-    reality-opts:
-      public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-      short-id: 5524f861c3b5d537
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: v6-95o.pages.dev
     _source: mibei77.com
-  - name: '🇮🇹 IT #0122'
-    type: vless
-    server: 217.60.56.76
-    port: 8443
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: maps.larchstatic.com
-    sni: maps.larchstatic.com
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: Z7M--MGYTA0aCYFr7hLafPyDxpNCagrCUh5Ra6ywHCI
-      short-id: 3fe053968bc3e763
-    _source: mibei77.com
-  - name: '🇸🇪 SE #0003'
+  - name: '🇸🇪 SE #0009'
     type: vless
     server: 94.185.83.38
     port: 443
-    udp: true
     uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+    flow: xtls-rprx-vision
+    udp: true
     tls: true
     servername: key-master-saver.com
+    sni: key-master-saver.com
+    skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
       public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
       short-id: 1c3e8241a8743df9
-    flow: xtls-rprx-vision
-    _source: wanzhuanmi.com
-  - name: '🇮🇹 IT #0083'
+    _source: mibei77.com
+  - name: '🇱🇺 LU #0001'
+    password: None
+    port: 9443
+    server: 185.221.132.226
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0031'
+    password: 'null'
+    port: 9002
+    server: 138.199.35.214
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    username: 'null'
+    udp: true
+    _source: clashnode.cc
+  - name: '🇫🇷 FR #0014'
     type: vless
-    server: 217.60.57.76
+    server: 196.242.3.9
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 3eee18g.es7.h1clayd.click
+    sni: 3eee18g.es7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ZMBsIiSpbCxqFqLF0mQoU6biVUEt4VSBF27yNqGj6CM
+      short-id: bcdf2f17d7371e1c
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 014330a0bc49
+    _source: mibei77.com
+  - name: '🇺🇸 US #0112'
+    type: vless
+    server: 104.26.14.111
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇺🇸 US #0125'
+    type: vless
+    server: 172.67.67.89
+    port: 443
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    udp: true
+    tls: true
+    servername: v1n4.11676767.xyz
+    sni: v1n4.11676767.xyz
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /pdf/out.html
+      headers:
+        Host: v1n4.11676767.xyz
+    _source: mibei77.com
+  - name: '🇺🇸 US #0004'
+    alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    encryption: none
+    network: ws
+    port: 443
+    server: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: ac532d5e-2b9c-45a2-85df-37b3b74cffde
+    ws-opts:
+      headers:
+        Host: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+        User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.77 Safari/537.36
+      path: /9dffa10cc2d3b317
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    xudp: true
+    packet-encoding: xudp
+    servername: fast-route-4aa49d-gw.staging-api-05a87c.workers.dev
+    _source: clashnode.cc
+  - name: '🇷🇺 RU #0024'
+    type: vless
+    server: nl.alpheratzz.org
     port: 8443
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
     flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: glyphs.larchstatic.com
-    sni: glyphs.larchstatic.com
+    servername: api-v1-6b10251e.vmagnum.win
+    sni: api-v1-6b10251e.vmagnum.win
     skip-cert-verify: false
-    client-fingerprint: random
-    reality-opts:
-      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-      short-id: c41e35299956dfb4
+    alpn:
+    - h2
+    client-fingerprint: firefox
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0001'
+    alterId: '0'
+    cipher: auto
+    network: tcp
+    port: 1270
+    server: 193.108.119.87
+    skip-cert-verify: false
+    sub_tag: K001-260618
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0071'
+    type: ss
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇩🇪 DE #0030'
+    type: ss
+    server: 47.254.149.88
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
     _source: freev2raynode.com
-  - name: '🇺🇸 US #0115'
+  - name: '🇲🇽 MX #0001'
+    type: vless
+    server: 38.213.228.141
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇱🇻 LV #0001'
+    cipher: aes-256-cfb
+    password: 45xgMgm386pjWjTx
+    port: 9082
+    server: 185.135.86.175
+    sub_tag: X001-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇳🇱 NL #0031'
+    type: vless
+    server: 72.56.99.67
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇸🇬 SG #0009'
+    type: vless
+    server: 43.174.192.1
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇳🇱 NL #0032'
+    type: vless
+    server: c2a3fcg.de27.hopnode.icu
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c2a3fcg.de27.hopnode.icu
+    sni: c2a3fcg.de27.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+      short-id: 54a479e84023e8c0
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7b9452553f64
+    _source: mibei77.com
+  - name: '🇺🇸 US #0002'
+    client-fingerprint: chrome
+    network: ws
+    port: 2087
+    server: 103.116.7.100
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
+    ws-opts:
+      headers:
+        Host: proxy-1cu.pages.dev
+        User-Agent: Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US) AppleWebKit/534.3
+          (KHTML, like Gecko) Chrome/6.0.472.63 Safari/534.3
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: proxy-1cu.pages.dev
+    _source: clashnode.cc
+  - name: '🇳🇱 NL #0012'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.203
+    sub_tag: A003-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0120'
+    type: trojan
+    server: 141.98.41.29
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇺🇸 US #0117'
+    type: trojan
+    server: 141.98.41.80
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇨🇦 CA #0006'
+    client-fingerprint: chrome
+    encryption: none
+    network: ws
+    port: 2096
+    server: saas.sin.fan
+    sub_tag: B007-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    ws-opts:
+      headers:
+        Host: vp8.1145678.xyz
+        User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_14_1) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/70.0.3538.77 Safari/537.36
+      path: /p
+    xudp: true
+    packet-encoding: xudp
+    servername: vp8.1145678.xyz
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0044'
+    type: vless
+    server: db66aft.ch1.h1clayd.click
+    port: 443
+    udp: true
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    tls: true
+    servername: db66aft.ch1.h1clayd.click
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+      short-id: 8e80a263986b5eac
+    _source: stairnode.com
+  - name: '🇮🇹 IT #0121'
+    type: trojan
+    server: 89.36.211.90
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0053'
+    type: trojan
+    server: 167.233.92.34
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0048'
+    type: trojan
+    server: 2.26.61.126
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇨🇦 CA #0018'
+    type: vless
+    server: 23.227.38.171
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇰🇷 KR #0006'
+    type: trojan
+    server: 168.107.40.4
+    port: 8443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0049'
+    type: trojan
+    server: 159.195.76.131
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇦🇹 AT #0002'
+    type: trojan
+    server: 193.219.97.183
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇸🇪 SE #0007'
+    type: trojan
+    server: 37.203.209.18
+    port: 8443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0054'
+    type: vless
+    server: 153.56.231.249
+    port: 443
+    uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+    udp: true
+    tls: true
+    servername: b1fca7g.pl11.hopnode.icu
+    sni: b1fca7g.pl11.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
+      short-id: 761e084bfa7e0c78
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 9de69a52a650
+    _source: mibei77.com
+  - name: '🇱🇹 LT #0002'
+    cipher: aes-256-cfb
+    password: JCJpbRbQZNw9XFZG
+    port: 9078
+    server: 195.238.126.20
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0005'
+    alterId: '0'
+    cipher: auto
+    network: tcp
+    port: 18000
+    server: 38.110.1.246
+    skip-cert-verify: false
+    sub_tag: S004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: community.fastly.steamstatic.com
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0103'
+    type: vless
+    server: 172.64.149.88
+    port: 443
+    uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+    udp: true
+    tls: true
+    servername: top-e4s.pages.dev
+    sni: top-e4s.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: top-e4s.pages.dev
+    _source: freev2raynode.com
+  - name: '🇨🇷 CR #0002'
+    type: vless
+    server: help1.digikala-aparat-zula.com
+    port: 443
+    uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+    udp: true
+    tls: true
+    servername: wallweb8.pages.dev
+    sni: wallweb8.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: wallweb8.pages.dev
+    _source: freev2raynode.com
+  - name: '🇮🇹 IT #0006'
+    type: ss
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0109'
     type: vmess
     server: 204.12.225.226
     port: 443
@@ -1507,6 +1242,126 @@ proxies:
       headers:
         Host: avgobeat.org
     _source: mibei77.com
+  - name: '🇨🇷 CR #0003'
+    type: vless
+    server: 190.93.244.166
+    port: 2096
+    uuid: b2853d19-fada-44dc-8d44-967d1af122e0
+    udp: true
+    tls: true
+    servername: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+    sni: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /eyJqdW5rIjoiWmFzVk5rd2siLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByZWZpeCIsInBhbmVsSVBzIjpbIlsyYTAyOjg5ODoxNDY6NjQ6Ol0iXX0=
+      headers:
+        Host: wqa3miojjr8fyozhiui--su3-ucg1gdx.pages.dev
+    _source: mibei77.com
+  - name: '🇯🇵 JP #0019'
+    type: trojan
+    server: 13.158.71.221
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: hkk-2-8hhh.ccc3cosmo.top
+    sni: hkk-2-8hhh.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: safari
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: hkk-2-8hhh.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇺🇸 US #0026'
+    password: 'null'
+    port: 9002
+    server: 138.199.35.198
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    username: 'null'
+    udp: true
+    _source: clashnode.cc
+  - name: '🇰🇷 KR #0007'
+    type: vless
+    server: 152.67.210.234
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇳🇱 NL #0010'
+    client-fingerprint: chrome
+    encryption: none
+    network: ws
+    port: 2087
+    server: 188.164.248.81
+    sub_tag: B007-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 099244b9-2168-4dbd-870e-cbbe9d6eb573
+    ws-opts:
+      headers:
+        Host: whitecreeper.pages.dev
+        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/31.0.1650.57 Safari/537.36
+      path: /proxyip=ProxyIP.SG.CMLiussss.Net
+    xudp: true
+    packet-encoding: xudp
+    servername: whitecreeper.pages.dev
+    _source: clashnode.cc
+  - name: '🇨🇦 CA #0001'
+    client-fingerprint: chrome
+    network: ws
+    port: 443
+    server: saas.sin.fan
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    ws-opts:
+      headers:
+        Host: v2n6.11676767.xyz
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/65.0.3325.181 Safari/537.36
+      path: /ranking/htm
+    xudp: true
+    packet-encoding: xudp
+    servername: v2n6.11676767.xyz
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0030'
+    alpn:
+    - http/1.1
+    client-fingerprint: android
+    network: xhttp
+    port: 443
+    server: ddddddd.260920-1.kdns.fr
+    sub_tag: K001-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: da988d4c-540f-4719-896e-a878812bad69
+    xhttp-opts:
+      host: ddddddd.260920-1.kdns.fr
+      mode: auto
+      path: /NgInAz8EvgxBHueA9ne8tqLzLX
+    servername: ddddddd.260920-1.kdns.fr
+    _source: clashnode.cc
   - name: '🇺🇸 US #0012'
     password: None
     port: 443
@@ -1518,21 +1373,420 @@ proxies:
     username: ''
     udp: true
     _source: clashnode.cc
-  - name: '🇳🇱 NL #0030'
+  - name: '🇺🇸 US #0126'
     type: vless
-    server: 55661dt.nl9.hopnode.icu
+    server: 172.64.152.19
     port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
     udp: true
     tls: true
-    servername: 55661dt.nl9.hopnode.icu
-    sni: 55661dt.nl9.hopnode.icu
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+    _source: mibei77.com
+  - name: '🇪🇸 ES #0003'
+    cipher: aes-256-cfb
+    password: EXN3S3eQpjE7EJu8
+    port: 9027
+    server: 5.188.181.201
+    sub_tag: M001-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇯🇵 JP #0015'
+    type: vless
+    server: 13.115.139.162
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇮🇹 IT #0058'
+    type: ss
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇪🇸 ES #0002'
+    cipher: aes-256-cfb
+    password: a3GFYt36Sm82Vys9
+    port: 9000
+    server: 5.188.181.201
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0023'
+    type: ss
+    server: 47.254.171.1
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: freev2raynode.com
+  - name: '🇳🇱 NL #0007'
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.49
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇯🇵 JP #0002'
+    network: tcp
+    port: 18461
+    server: 168.110.21.56
+    sub_tag: C002-260622
+    type: vless
+    udp: true
+    uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+    _source: clashnode.cc
+  - name: '🇯🇵 JP #0003'
+    cipher: aes-256-gcm
+    password: '123456'
+    port: 5555
+    server: 8.216.18.167
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0009'
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇺🇸 US #0092'
+    type: vless
+    server: denizafzar.ir
+    port: 2087
+    uuid: 50414e45-4c5f-5a45-5553-e5e81d100220
+    udp: true
+    tls: true
+    servername: g6zw28emu0as.pages.dev
+    sni: g6zw28emu0as.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /stream/PANEL_ZEUS/e5e81d100220
+      headers:
+        Host: g6zw28emu0as.pages.dev
+    _source: freev2raynode.com
+  - name: '🇳🇱 NL #0006'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.180
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇯🇵 JP #0001'
+    client-fingerprint: chrome
+    network: ws
+    port: 4798
+    server: 107.191.53.86
+    sub_tag: A004-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1fa79462-3a93-43f6-86b5-82c1536203df
+    ws-opts:
+      headers:
+        Host: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
+        User-Agent: Mozilla/5.0 (Linux; Android 8.0.0; ANE-LX3 Build/HUAWEIANE-LX3)
+          AppleWebKit/537.36 (KHTML, like Gecko) Chrome/69.0.3497.100 Mobile Safari/537.36
+      path: /@Marisa_kristi
+    xudp: true
+    packet-encoding: xudp
+    servername: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
+    _source: clashnode.cc
+  - name: '🇧🇪 BE #0004'
+    type: trojan
+    server: 35.241.172.224
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: 0o3vr2n5k2.bpuk2026.top
+    sni: 0o3vr2n5k2.bpuk2026.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: 0o3vr2n5k2.bpuk2026.top
+    _source: mibei77.com
+  - name: '🇺🇸 US #0115'
+    type: trojan
+    server: sclass-c2.catcat321.com
+    port: 20003
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    udp: true
+    tls: true
+    servername: hk.catxstar.com
+    sni: hk.catxstar.com
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🇫🇮 FI #0001'
+    client-fingerprint: edge
+    encryption: none
+    network: tcp
+    port: 8009
+    server: static.237.152.62.46.clients.your-server.de
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+    xudp: true
+    packet-encoding: xudp
+    servername: hy.cksurge.ir
+    _source: clashnode.cc
+  - name: '🇫🇮 FI #0008'
+    type: vless
+    server: 157.228.172.171
+    port: 8443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.tkgogocsgo.top
+    sni: eeeccc.tkgogocsgo.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.tkgogocsgo.top
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0055'
+    type: trojan
+    server: 62.171.141.237
+    port: 2053
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: 44-ml-2.ccc4vortex.top
+    sni: 44-ml-2.ccc4vortex.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: 44-ml-2.ccc4vortex.top
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0051'
+    type: vless
+    server: 152.53.156.63
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇱🇹 LT #0009'
+    type: vless
+    server: 89.40.0.183
+    port: 443
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+    tls: true
+    servername: bdc5a0t.lt3.h1clayd.click
+    sni: bdc5a0t.lt3.h1clayd.click
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: e1fe01eaac657173
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
     _source: mibei77.com
+  - name: '🇺🇸 US #0028'
+    password: ''
+    port: 9002
+    server: 138.199.35.196
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0021'
+    client-fingerprint: firefox
+    network: ws
+    port: 8443
+    server: 104.19.52.70
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
+    ws-opts:
+      headers:
+        Host: edge-fef90023.pages.dev
+        User-Agent: Mozilla/5.0 (Windows NT 6.2; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/70.0.3538.102 Safari/537.36
+      path: /
+    xudp: true
+    packet-encoding: xudp
+    servername: edge-fef90023.pages.dev
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0011'
+    alpn:
+    - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+    port: 443
+    server: 104.21.79.17
+    skip-cert-verify: false
+    sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    sub_tag: M003-260806
+    type: trojan
+    udp: true
+    ws-opts:
+      headers:
+        User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+      path: /tr/xgIpW572ghv1vWk0aW9
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    _source: clashnode.cc
+  - name: '🇬🇧 GB #0001'
+    network: tcp
+    port: 4443
+    server: 57.129.131.200
+    sub_tag: A004-260618
+    type: vless
+    udp: true
+    uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+    xudp: true
+    packet-encoding: xudp
+    servername: 57.129.131.200
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0004'
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0074'
+    type: ss
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇵🇱 PL #0001'
+    cipher: aes-256-cfb
+    password: tkhHVxxfM2QErBWe
+    port: 9062
+    server: 217.30.10.44
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0020'
+    password: None
+    port: 9443
+    server: 23.169.224.34
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    username: ''
+    udp: true
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0040'
+    type: vless
+    server: 104.224.47.81
+    port: 443
+    udp: true
+    uuid: 3fca127d-f515-4afe-8742-32478fc784e4
+    tls: true
+    servername: crops-video.download
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+      short-id: ''
+    flow: xtls-rprx-vision
+    _source: stairnode.com
+  - name: '🇺🇸 US #0114'
+    type: vless
+    server: 104.17.187.57
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: tw1.bbusxxxh.top
+    sni: tw1.bbusxxxh.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: tw1.bbusxxxh.top
+    _source: mibei77.com
+  - name: '🇳🇱 NL #0011'
+    password: 'null'
+    port: 443
+    server: 5.255.118.82
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    username: 'null'
+    udp: true
+    _source: clashnode.cc
+  - name: '🇳🇪 NE #0008'
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    udp: true
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+    _source: wanzhuanmi.com
   - name: '🇺🇸 US #0037'
     type: vless
     server: 104.21.70.21
@@ -1549,47 +1803,305 @@ proxies:
       headers:
         Host: xstack.mahanfixe.workers.dev
     _source: nodeclash.com
-  - name: '🇭🇰 HK #0008'
-    type: vless
-    server: 8.217.1.203
-    port: 8443
+  - name: '🇱🇹 LT #0001'
+    cipher: aes-256-cfb
+    password: y9VURyNzJWNRYEGQ
+    port: 9008
+    server: 195.238.126.20
+    sub_tag: A004-260618
+    type: ss
     udp: true
-    uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-    tls: true
-    servername: www.apple.com
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-      short-id: 0bf55f64
-    flow: xtls-rprx-vision
-    _source: wanzhuanmi.com
-  - name: '🇺🇸 US #0123'
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0118'
     type: vless
-    server: assets2.plumstatic.com
+    server: 172.86.105.183
     port: 443
-    uuid: c9c0a897-3a9a-461d-9185-50654ed88180
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
     udp: true
     tls: true
-    servername: assets2.plumstatic.com
-    sni: assets2.plumstatic.com
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /ws
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
     _source: mibei77.com
-  - name: '🇯🇵 JP #0015'
+  - name: '🇯🇵 JP #0013'
     type: vless
-    server: 104.192.82.17
-    port: 443
-    uuid: 846186d1-917c-463d-bc41-b89777c301df
-    flow: xtls-rprx-vision
+    server: 167.148.6.161
+    port: 2083
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
     udp: true
     tls: true
-    servername: www.17173.com
-    sni: www.17173.com
+    servername: eeeccc.tkgogocsgo.top
+    sni: eeeccc.tkgogocsgo.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.tkgogocsgo.top
+    _source: mibei77.com
+  - name: '🇩🇪 DE #0004'
+    client-fingerprint: firefox
+    encryption: none
+    network: ws
+    port: 2096
+    server: 191.217.215.228
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+    ws-opts:
+      headers:
+        Host: st3b6e5.rumedia-cdn.com
+        User-Agent: Mozilla/5.0 (Linux; Android 6.0; vivo 1610 Build/MMB29M) AppleWebKit/537.36
+          (KHTML, like Gecko) Chrome/53.0.2785.124 Mobile Safari/537.36
+      path: /cdn/v3/live
+    xudp: true
+    packet-encoding: xudp
+    servername: st3b6e5.rumedia-cdn.com
+    _source: clashnode.cc
+  - name: '🇯🇵 JP #0017'
+    type: vless
+    server: 160.251.142.20
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇺🇸 US #0014'
+    alpn:
+    - ''
+    alterId: '0'
+    cipher: auto
+    network: ws
+    port: 443
+    server: 104.21.80.180
+    skip-cert-verify: false
+    sub_tag: M003-260806
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+    ws-opts:
+      headers:
+        Host: vmess.lbw666.dpdns.org
+      path: /ws
+    xudp: true
+    packet-encoding: xudp
+    servername: vmess.lbw666.dpdns.org
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0052'
+    type: trojan
+    server: 167.71.50.110
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: hkk-2-8hhh.ccc3cosmo.top
+    sni: hkk-2-8hhh.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: safari
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: hkk-2-8hhh.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇯🇵 JP #0012'
+    type: vless
+    server: 43.170.8.95
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    udp: true
+    tls: true
+    servername: jp3.yohototo.top
+    sni: jp3.yohototo.top
+    skip-cert-verify: false
+    client-fingerprint: unsafe
+    network: ws
+    ws-opts:
+      path: /tyxyws
+      headers:
+        Host: jp3.yohototo.top
+    _source: freev2raynode.com
+  - name: '🇭🇰 HK #0008'
+    type: vless
+    server: 103.219.194.151
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇸🇪 SE #0005'
+    type: vless
+    server: 70.34.214.205
+    port: 443
+    uuid: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: eeeccc.ttttlefjljl.xyz
+    sni: eeeccc.ttttlefjljl.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: eeeccc.ttttlefjljl.xyz
+    _source: mibei77.com
+  - name: '🇨🇦 CA #0017'
+    type: trojan
+    server: 23.227.38.99
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
     skip-cert-verify: false
     client-fingerprint: chrome
-    reality-opts:
-      public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-      short-id: 664f6c2dcbea3b3d
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
     _source: mibei77.com
+  - name: '🇺🇸 US #0119'
+    type: trojan
+    server: 132.243.28.205
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇺🇸 US #0121'
+    type: trojan
+    server: 137.184.191.160
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇺🇸 US #0116'
+    type: trojan
+    server: 108.165.189.78
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇯🇵 JP #0018'
+    type: trojan
+    server: 35.78.169.69
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇪🇪 EE #0009'
+    type: trojan
+    server: 46.36.219.229
+    port: 8443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇰🇷 KR #0008'
+    type: trojan
+    server: 123.111.169.70
+    port: 443
+    password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+    udp: true
+    tls: true
+    servername: uuu-2-8uuu.ccc3cosmo.top
+    sni: uuu-2-8uuu.ccc3cosmo.top
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /images
+      headers:
+        Host: uuu-2-8uuu.ccc3cosmo.top
+    _source: mibei77.com
+  - name: '🇳🇱 NL #0002'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.191
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0029'
+    port: 443
+    server: 137.175.22.84
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
