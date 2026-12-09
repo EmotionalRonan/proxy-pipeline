@@ -1,97 +1,195 @@
 # Mihomo-Verified Working Proxy Nodes (v2)
-# Tested: 2026-12-08 08:01:26
+# Tested: 2026-12-09 07:29:12
 # Test URL: http://www.gstatic.com/generate_204 | Timeout: 4000ms
-# Verified working: 142 / 349 sampled
-# Weighted estimate: ~247 / 547 total
+# Verified working: 87 / 317 sampled
+# Weighted estimate: ~216 / 567 total
 proxies:
-  - name: '🇺🇸 US #0071'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 95.215.201.18
+  - name: '🇨🇦 CA #0018'
+    type: vless
+    server: 162.159.198.1
+    port: 443
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+    udp: true
+    tls: true
+    servername: v6-95o.pages.dev
+    sni: v6-95o.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: v6-95o.pages.dev
+    _source: nodeclash.com
+  - name: '🇬🇧 GB #0013'
+    cipher: chacha20-ietf-poly1305
+    password: n87cM0Lv7Y3T
+    port: 443
+    server: 66.163.117.245
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0051'
+    type: ss
+    server: 47.254.149.216
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+    _source: wanzhuanmi.com
+  - name: '🇳🇱 NL #0013'
+    cipher: chacha20-ietf-poly1305
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    port: 8080
+    server: 82.38.31.46
+    sub_tag: A003-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇵🇱 PL #0002'
+    cipher: aes-256-cfb
+    password: tkhHVxxfM2QErBWe
+    port: 9062
+    server: 217.30.10.44
     sub_tag: A004-260618
     type: ss
     udp: true
     _source: clashnode.cc
-  - name: '🇯🇵 JP #0051'
+  - name: '🇵🇱 PL #0004'
+    cipher: aes-256-cfb
+    password: mENfxTFQpRKKh4As
+    port: 9071
+    server: 217.30.10.44
+    sub_tag: A004-260618
     type: ss
-    server: 8.209.249.190
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0082'
+    udp: true
+    _source: clashnode.cc
+  - name: '🇵🇱 PL #0003'
+    cipher: aes-256-cfb
+    password: jt2ekBNc9HuVtm2a
+    port: 9052
+    server: 217.30.10.44
+    sub_tag: A004-260618
     type: ss
-    server: 8.216.6.223
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0031'
-    type: ss
-    server: 8.216.11.25
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0075'
-    type: ss
-    server: 8.216.9.42
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0086'
-    type: ss
-    server: 8.216.8.0
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0050'
-    type: ss
-    server: 8.209.222.150
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0065'
-    type: ss
-    server: 8.216.3.160
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0150'
+    udp: true
+    _source: clashnode.cc
+  - name: '🇬🇧 GB #0016'
+    network: tcp
+    port: 4443
+    server: 57.129.131.200
+    sub_tag: A004-260618
     type: vless
-    server: www.visa.com
-    port: 2053
-    uuid: 27b1488b-770e-41cf-806a-3d6ca6ab7189
+    udp: true
+    uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+    xudp: true
+    packet-encoding: xudp
+    servername: 57.129.131.200
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0120'
+    type: vless
+    server: c3c488t.de27.hopnode.icu
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
     udp: true
     tls: true
-    servername: 126.twperfect.com
-    sni: 126.twperfect.com
+    servername: c3c488t.de27.hopnode.icu
+    sni: c3c488t.de27.hopnode.icu
     skip-cert-verify: false
     client-fingerprint: firefox
-    network: ws
-    ws-opts:
-      path: /vless-argo?ed=2560
-      headers:
-        Host: 126.twperfect.com
-    _source: mibei77.com
-  - name: '🇯🇵 JP #0081'
+    reality-opts:
+      public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+      short-id: 755b0495328ac861
+    _source: nodeclash.com
+  - name: '🇯🇵 JP #0059'
     type: ss
-    server: 8.211.174.191
+    server: 8.216.14.94
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0057'
+  - name: '🇯🇵 JP #0092'
+    type: ss
+    server: 8.216.0.168
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    _source: clashnodev2ray.github.io
+  - name: '🇪🇪 EE #0006'
+    type: vless
+    server: 89.150.40.253
+    port: 443
+    udp: true
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    tls: true
+    servername: c2a3fcg.de27.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+      short-id: 54a479e84023e8c0
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7b9452553f64
+    _source: wanzhuanmi.com
+  - name: '🇮🇹 IT #0049'
+    type: ss
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0222'
+    type: vless
+    server: 172.64.67.139
+    port: 443
+    uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+    udp: true
+    tls: true
+    servername: senflarelink-node-5najhn.pages.dev
+    sni: senflarelink-node-5najhn.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: senflarelink-node-5najhn.pages.dev
+    _source: mibei77.com
+  - name: '🇳🇱 NL #0023'
+    type: hysteria2
+    server: 89.40.70.197
+    port: 443
+    password: a4b069f8-c87a-424a-a196-46743963f06c
+    udp: true
+    servername: big2.cf-data-sync.ru
+    sni: big2.cf-data-sync.ru
+    skip-cert-verify: false
+    _source: nodeclash.com
+  - name: '🇸🇪 SE #0007'
+    type: vless
+    server: 94.185.83.38
+    port: 443
+    uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: brointelengence.com
+    sni: brointelengence.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+      short-id: 1c3e8241a8743df9
+    _source: nodeclash.com
+  - name: '🇺🇸 US #0053'
     alterId: '0'
     cipher: auto
     network: tcp
     port: 1270
-    server: 67.220.74.197
+    server: 162.251.61.46
     skip-cert-verify: false
     sub_tag: K001-260618
     tls: true
@@ -102,508 +200,28 @@ proxies:
     packet-encoding: xudp
     servername: xmfhlpy.com
     _source: clashnode.cc
-  - name: '🇯🇵 JP #0090'
-    type: ss
-    server: 8.216.18.167
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0067'
-    type: ss
-    server: 8.216.17.52
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0101'
-    type: ss
-    server: 8.216.4.146
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0030'
-    type: ss
-    server: 47.74.49.154
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0078'
-    type: ss
-    server: 8.216.19.169
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇫🇷 FR #0001'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 79.137.99.183
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0093'
-    type: ss
-    server: 8.211.154.126
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0062'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 38.91.107.19
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0057'
-    type: ss
-    server: 8.216.17.189
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇬🇧 GB #0019'
-    type: ss
-    server: 89.125.151.127
-    port: 443
-    cipher: chacha20-ietf-poly1305
-    password: 2RXtncRmxOCPnNJvr9E2Ko
-    udp: true
-    _source: stairnode.com
-  - name: '🇯🇵 JP #0022'
-    type: ss
-    server: 8.211.131.30
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0053'
-    type: ss
-    server: 8.209.198.176
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0025'
-    type: ss
-    server: 8.209.236.164
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇮🇹 IT #0087'
-    type: ss
-    server: 202.50.253.27
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0087'
-    type: ss
-    server: 8.216.3.83
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0083'
-    type: ss
-    server: 8.211.129.80
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0094'
-    type: ss
-    server: 8.216.0.168
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0092'
-    type: ss
-    server: 8.216.18.189
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0099'
-    type: ss
-    server: 47.91.15.175
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0042'
-    type: ss
-    server: 8.209.196.11
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0033'
-    type: ss
-    server: 8.216.16.102
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0024'
-    type: ss
-    server: 8.216.18.173
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0097'
-    type: ss
-    server: 8.216.8.176
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0096'
-    type: ss
-    server: 47.91.15.111
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0054'
-    type: ss
-    server: 8.216.8.135
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇩🇪 DE #0061'
-    type: ss
-    server: 47.254.148.169
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    udp: true
-    _source: stairnode.com
-  - name: '🇯🇵 JP #0046'
-    type: ss
-    server: 47.74.40.243
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0074'
-    type: ss
-    server: 8.216.15.46
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇩🇪 DE #0019'
-    type: ss
-    server: 47.254.128.109
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0049'
-    type: ss
-    server: 47.74.0.207
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0121'
-    type: vless
-    server: cloudflare.seeck.cn
-    port: 443
-    uuid: b69cf773-da16-486e-afce-a45b94f998b3
-    skip-cert-verify: true
-    udp: true
-    tls: true
-    network: ws
-    servername: senflarelink-node-xfcyh2.pages.dev
-    ws-opts:
-      path: /
-      headers:
-        host: senflarelink-node-xfcyh2.pages.dev
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0019'
-    type: ss
-    server: 8.209.249.205
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇬🇧 GB #0015'
-    cipher: rc4-md5
-    password: 14fFPrbezE3HDZzsMOr6
-    port: 8080
-    server: 146.70.61.37
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇮🇹 IT #0091'
-    type: ss
-    server: 202.50.253.63
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0136'
-    type: vless
-    server: 104.18.42.98
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    skip-cert-verify: true
-    udp: true
-    tls: true
-    network: ws
-    servername: jp3.yohototo.top
-    ws-opts:
-      path: /tyxyws
-      headers:
-        host: jp3.yohototo.top
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0028'
-    type: ss
-    server: 8.216.5.230
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇨🇦 CA #0010'
-    alterId: '0'
-    cipher: auto
-    network: tcp
-    port: 18000
-    server: 23.162.200.198
-    skip-cert-verify: false
-    sub_tag: C002-260622
-    tls: false
-    type: vmess
-    udp: true
-    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-    xudp: true
-    packet-encoding: xudp
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0035'
-    type: ss
-    server: 47.91.16.50
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
   - name: '🇳🇱 NL #0010'
+    port: 443
+    server: 51.158.243.91
+    skip-cert-verify: true
+    sni: 51.158.243.91
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇳🇱 NL #0011'
     cipher: chacha20-ietf-poly1305
     password: k1dBOmOB4oqi7Ump37a1bQ
     port: 8080
-    server: 82.38.31.194
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇳🇱 NL #0012'
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-    port: 443
-    server: 82.38.31.165
+    server: 82.38.31.185
     sub_tag: A004-260618
     type: ss
     udp: true
     _source: clashnode.cc
-  - name: '🇯🇵 JP #0029'
+  - name: '🇮🇹 IT #0007'
     type: ss
-    server: 8.209.199.75
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇮🇹 IT #0092'
-    type: ss
-    server: 202.50.253.54
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    _source: clashnodev2ray.github.io
-  - name: '🇫🇷 FR #0002'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 172.99.189.142
-    sub_tag: M003-260806
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0112'
-    type: vless
-    server: 179.255.137.204
-    port: 8443
-    uuid: b69cf773-da16-486e-afce-a45b94f998b3
-    skip-cert-verify: true
-    udp: true
-    tls: true
-    network: ws
-    servername: senflarelink-node-xfcyh2.pages.dev
-    ws-opts:
-      path: /
-      headers:
-        host: senflarelink-node-xfcyh2.pages.dev
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0056'
-    type: ss
-    server: 47.91.31.150
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0059'
-    type: ss
-    server: 8.216.17.86
-    port: 6666
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0103'
-    type: vless
-    server: 43.170.8.95
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    skip-cert-verify: true
-    udp: true
-    tls: true
-    network: ws
-    servername: jp3.yohototo.top
-    ws-opts:
-      path: /tyxyws
-      headers:
-        host: jp3.yohototo.top
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0063'
-    type: ss
-    server: 47.74.24.29
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0070'
-    cipher: aes-256-gcm
-    password: Y6R9pAtvxxzmGC
-    port: 8888
-    server: 15.204.246.107
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0088'
-    type: ss
-    server: 8.216.17.19
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0048'
-    type: ss
-    server: 8.216.5.89
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇫🇷 FR #0003'
-    network: ws
-    port: 2025
-    server: 88.151.197.87
-    sub_tag: M003-260806
-    type: vless
-    udp: true
-    uuid: 1697852e-cd5c-472d-b377-0def0f301d98
-    ws-opts:
-      headers:
-        Host: ''
-        User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T) AppleWebKit/537.36
-          (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
-      path: /
-    xudp: true
-    packet-encoding: xudp
-    servername: 88.151.197.87
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0018'
-    type: ss
-    server: 8.216.9.154
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0066'
-    type: ss
-    server: 47.74.40.77
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0106'
-    type: vless
-    server: 62.106.70.68
-    port: 443
-    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-    udp: true
-    tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: false
-    client-fingerprint: unsafe
-    network: ws
-    ws-opts:
-      path: /tyxyws
-      headers:
-        Host: jp3.yohototo.top
-    _source: mibei77.com
-  - name: '🇯🇵 JP #0037'
-    type: ss
-    server: 47.245.42.226
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0043'
-    type: ss
-    server: 47.74.18.249
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇩🇪 DE #0060'
-    type: ss
-    server: 47.254.171.1
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    udp: true
-    _source: stairnode.com
-  - name: '🇯🇵 JP #0021'
-    type: ss
-    server: 8.209.221.90
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0069'
-    type: ss
-    server: 47.245.54.15
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇮🇹 IT #0041'
-    type: ss
-    server: 202.50.253.36
+    server: 202.50.253.72
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -611,36 +229,35 @@ proxies:
     tls: false
     skip-cert-verify: false
     _source: clashnode.cc
-  - name: '🇯🇵 JP #0061'
-    type: ss
-    server: 8.216.14.94
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0026'
-    type: ss
-    server: 47.74.9.21
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0091'
-    type: ss
-    server: 8.211.130.59
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇩🇪 DE #0062'
-    type: ss
-    server: 47.254.183.65
-    port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  - name: '🇩🇪 DE #0020'
+    encryption: none
+    network: ws
+    port: 80
+    server: 57.129.41.216
+    sub_tag: M002-260618
+    type: vless
     udp: true
-    _source: stairnode.com
-  - name: '🇺🇸 US #0149'
+    uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+    ws-opts:
+      headers:
+        Host: OV-Germany1.09vpn.com
+        User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/70.0.3538.67 Safari/537.36
+      path: /vless/
+    xudp: true
+    packet-encoding: xudp
+    _source: clashnode.cc
+  - name: '🇨🇿 CZ #0004'
+    password: None
+    port: 443
+    server: 185.216.35.66
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0160'
     type: trojan
     server: sclass-c2.catcat321.com
     port: 20003
@@ -651,59 +268,76 @@ proxies:
     sni: hk.catxstar.com
     skip-cert-verify: false
     _source: mibei77.com
-  - name: '🇺🇸 US #0103'
+  - name: '🇮🇹 IT #0030'
+    type: ss
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0146'
     type: vless
-    server: 172.64.152.19
+    server: 104.18.153.10
     port: 443
     uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    skip-cert-verify: true
     udp: true
     tls: true
-    servername: jp3.yohototo.top
-    sni: jp3.yohototo.top
-    skip-cert-verify: false
-    client-fingerprint: unsafe
     network: ws
+    servername: jp3.yohototo.top
     ws-opts:
       path: /tyxyws
       headers:
-        Host: jp3.yohototo.top
-    _source: nodeclash.com
-  - name: '🇺🇸 US #0108'
-    type: vmess
-    server: 188.114.99.137
-    port: 443
-    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-    cipher: auto
-    alterId: 0
-    tls: true
-    servername: guanwang.awsno.com
-    sni: guanwang.awsno.com
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /hls/cctv5phd.m3u8
-      headers:
-        Host: guanwang.awsno.com
-    _source: nodeclash.com
-  - name: '🇺🇸 US #0069'
-    network: ws
-    port: 80
-    server: support.zoom.us
-    sub_tag: A004-260618
-    type: vless
+        host: jp3.yohototo.top
+    _source: clashnodev2ray.github.io
+  - name: '🇮🇹 IT #0101'
+    type: ss
+    server: 202.50.253.63
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-    uuid: 674a9b19-5c04-4041-a453-135d41eb8aae
-    ws-opts:
-      headers:
-        Host: lk-free.crazyhearthacker.store
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/64.0.3282.186 Safari/537.36
-      path: /@Mr_crazy_Heart_Hacker
-    xudp: true
-    packet-encoding: xudp
-    servername: support.zoom.us
+    _source: wanzhuanmi.com
+  - name: '🇫🇷 FR #0001'
+    port: 8090
+    server: 217.181.201.254
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
     _source: clashnode.cc
-  - name: '🇺🇸 US #0107'
+  - name: '🇺🇸 US #0052'
+    password: x
+    port: 7125
+    server: by-us-fmt-5-edge-0.bringyour.com
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    username: 06H4KPD7D5EQ3JLIGNE35NG57R9JSI98S42IG0BMCQQFLJJJL9C7HPT974
+    udp: true
+    sni: by-us-fmt-5-edge-0.bringyour.com
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0056'
+    type: ss
+    server: 47.254.149.88
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    udp: true
+    _source: stairnode.com
+  - name: '🇯🇵 JP #0091'
+    type: ss
+    server: 8.211.154.126
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    _source: clashnodev2ray.github.io
+  - name: '🇺🇸 US #0242'
     type: vmess
     server: 104.18.42.163
     port: 443
@@ -719,8 +353,52 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-    _source: nodeclash.com
-  - name: '🇺🇸 US #0106'
+    _source: oneclash.cc
+  - name: '🇨🇭 CH #0001'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 23.166.88.189
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0055'
+    alterId: '0'
+    cipher: auto
+    network: tcp
+    port: 18000
+    server: 38.110.1.246
+    skip-cert-verify: false
+    sub_tag: S004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: community.fastly.steamstatic.com
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0021'
+    port: 443
+    server: 176.94.74.21
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0078'
+    password: None
+    port: 9002
+    server: 138.199.35.207
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0086'
     type: vmess
     server: 172.67.190.164
     port: 443
@@ -736,321 +414,40 @@ proxies:
       path: /hls/cctv5phd.m3u8
       headers:
         Host: guanwang.awsno.com
-    _source: nodeclash.com
-  - name: '🇺🇸 US #0059'
-    cipher: rc4-md5
-    password: 14fFPrbezE3HDZzsMOr6
-    port: 8080
-    server: 79.110.53.169
-    sub_tag: M003-260806
-    type: ss
-    udp: true
     _source: clashnode.cc
-  - name: '🇺🇸 US #0085'
-    type: vless
-    server: www.vmware.com
-    port: 2087
-    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-    udp: true
-    tls: true
-    servername: v7-e4v.pages.dev
-    sni: v7-e4v.pages.dev
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: v7-e4v.pages.dev
-    _source: nodeclash.com
-  - name: '🇯🇵 JP #0079'
+  - name: '🇩🇪 DE #0019'
     type: ss
-    server: 47.245.32.129
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0058'
-    port: 9002
-    server: 138.199.35.202
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0098'
-    type: ss
-    server: 8.209.197.190
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0020'
-    type: ss
-    server: 8.216.14.14
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0085'
-    type: ss
-    server: 8.216.9.15
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0080'
-    type: ss
-    server: 8.209.221.183
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0040'
-    type: ss
-    server: 8.216.15.30
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0089'
-    type: ss
-    server: 8.216.1.127
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇬🇧 GB #0014'
-    network: tcp
-    port: 4443
-    server: 57.129.131.200
-    sub_tag: A004-260618
-    type: vless
-    udp: true
-    uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-    xudp: true
-    packet-encoding: xudp
-    servername: 57.129.131.200
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0052'
-    type: ss
-    server: 8.216.9.41
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇮🇹 IT #0088'
-    type: ss
-    server: 202.50.253.18
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0073'
-    type: ss
-    server: 8.211.174.60
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0060'
-    type: ss
-    server: 8.211.132.94
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇳🇱 NL #0007'
-    cipher: chacha20-ietf-poly1305
-    password: oZIoA69Q8yhcQV8ka3Pa3A
-    port: 8080
-    server: 82.38.31.157
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0053'
-    cipher: aes-256-gcm
-    password: pKEW8JPByTVTLtM
+    server: 47.254.128.109
     port: 443
-    server: 15.204.247.244
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0034'
-    type: ss
-    server: 47.74.41.139
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0027'
-    type: ss
-    server: 47.74.27.11
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0068'
-    type: ss
-    server: 47.91.29.60
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇩🇪 DE #0047'
-    type: vless
-    server: 31.59.169.173
-    port: 443
-    udp: true
-    uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-    tls: true
-    servername: 31-59-169-173.sslip.io
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
-      short-id: f3893dce87b95694
-    network: grpc
-    grpc-opts:
-      grpc-service-name: grpc
-    _source: wanzhuanmi.com
-  - name: '🇯🇵 JP #0039'
-    type: ss
-    server: 47.91.2.13
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0079'
-    client-fingerprint: chrome
-    network: ws
-    port: 443
-    server: 154.197.64.252
-    sub_tag: B007-260618
-    tls: true
-    type: vless
-    udp: true
-    uuid: 08038e90-7fe9-49c9-bbdc-b7044d6bd348
-    ws-opts:
-      headers:
-        Host: worker3.notoj58234.workers.dev
-        User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/47.0.2526.111 Safari/537.36 MVisionPlayer/1.0.0.0
-      path: /
-    xudp: true
-    packet-encoding: xudp
-    servername: worker3.notoj58234.workers.dev
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0023'
-    type: ss
-    server: 8.209.253.213
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0016'
-    type: ss
-    server: 8.209.236.2
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0045'
-    type: ss
-    server: 47.74.17.125
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇮🇹 IT #0009'
-    type: ss
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
     udp: true
     tls: false
     skip-cert-verify: false
     _source: clashnode.cc
-  - name: '🇯🇵 JP #0041'
-    type: ss
-    server: 8.216.10.204
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0055'
-    type: ss
-    server: 8.216.8.84
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0076'
-    type: ss
-    server: 8.216.15.55
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0062'
-    type: ss
-    server: 8.216.9.151
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0071'
-    type: ss
-    server: 8.216.6.19
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0072'
-    type: ss
-    server: 8.216.9.190
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0032'
-    type: ss
-    server: 8.216.4.158
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0095'
-    type: ss
-    server: 8.216.9.217
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇩🇪 DE #0037'
-    type: ss
-    server: 47.254.167.157
+  - name: '🇺🇸 US #0113'
+    type: vless
+    server: bdc5a0t.lt3.h1clayd.click
     port: 443
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0047'
-    type: ss
-    server: 8.211.128.146
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇩🇪 DE #0020'
-    alterId: 0
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    udp: true
+    tls: true
+    servername: bdc5a0t.lt3.h1clayd.click
+    sni: bdc5a0t.lt3.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+    _source: nodeclash.com
+  - name: '🇺🇸 US #0054'
+    alterId: '0'
     cipher: auto
-    client-fingerprint: chrome
     network: tcp
     port: 1270
-    server: 185.177.229.95
-    sub_tag: B007-260618
+    server: 38.91.107.84
+    skip-cert-verify: false
+    sub_tag: K001-260618
     tls: true
     type: vmess
     udp: true
@@ -1059,121 +456,39 @@ proxies:
     packet-encoding: xudp
     servername: xmfhlpy.com
     _source: clashnode.cc
-  - name: '🇮🇹 IT #0024'
-    type: ss
-    server: 202.50.253.99
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    _source: clashnode.cc
-  - name: '🇺🇸 US #0061'
-    network: tcp
-    port: 10443
-    server: 45.138.100.248
-    sub_tag: A001-260618
+  - name: '🇺🇸 US #0112'
     type: vless
+    server: 8d3887t.nl25.h1clayd.shop
+    port: 443
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
     udp: true
-    uuid: ae908ff5-f749-402c-af25-e6e9aef4d6bb
-    xudp: true
-    packet-encoding: xudp
-    servername: 45.138.100.248
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0036'
-    type: ss
-    server: 8.216.9.142
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0064'
-    port: 9002
-    server: 138.199.35.216
-    skip-cert-verify: true
-    sub_tag: R002-260618
     tls: true
-    type: http
-    udp: true
-    _source: clashnode.cc
-  - name: '🇮🇹 IT #0086'
-    type: ss
-    server: 202.50.253.81
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    _source: clashnodev2ray.github.io
-  - name: '🇺🇸 US #0080'
-    alterId: 0
-    cipher: aes-128-gcm
-    network: tcp
-    port: 18000
-    server: 67.220.95.3
+    servername: 8d3887t.nl25.h1clayd.shop
+    sni: 8d3887t.nl25.h1clayd.shop
     skip-cert-verify: false
-    sub_tag: B007-260618
-    tls: false
-    type: vmess
-    udp: true
-    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-    xudp: true
-    packet-encoding: xudp
-    _source: clashnode.cc
-  - name: '🇯🇵 JP #0084'
-    type: ss
-    server: 8.216.16.98
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0044'
-    type: ss
-    server: 47.245.40.193
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇫🇷 FR #0012'
-    type: vless
-    server: 78.17.208.185
-    port: 8444
-    udp: true
-    uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-    tls: true
-    servername: 78-17-208-185.sslip.io
     client-fingerprint: firefox
     reality-opts:
-      public-key: ptE6ekYzSwe-1I300pZFUKuDyHHuoj6Cn6DgjnHSb0o
-      short-id: 3db7a121449d89da
-    network: grpc
-    grpc-opts:
-      grpc-service-name: grpc
-    _source: wanzhuanmi.com
-  - name: '🇯🇵 JP #0077'
-    type: ss
-    server: 8.216.18.139
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇯🇵 JP #0017'
-    type: ss
-    server: 8.216.18.170
-    port: 5555
-    cipher: aes-256-gcm
-    password: '123456'
-    _source: clashnodev2ray.github.io
-  - name: '🇮🇹 IT #0094'
-    type: ss
-    server: 202.50.253.45
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-    _source: wanzhuanmi.com
-  - name: '🇺🇸 US #0133'
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: 3c32e1d148f1b29c
+    _source: nodeclash.com
+  - name: '🇺🇸 US #0121'
     type: vless
-    server: 104.18.153.10
+    server: 95e489t.pl17.hopnode.icu
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: 95e489t.pl17.hopnode.icu
+    sni: 95e489t.pl17.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+      short-id: 1463e3da6fb051f8
+    _source: nodeclash.com
+  - name: '🇺🇸 US #0149'
+    type: vless
+    server: 104.18.42.98
     port: 443
     uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
     skip-cert-verify: true
@@ -1186,7 +501,167 @@ proxies:
       headers:
         host: jp3.yohototo.top
     _source: clashnodev2ray.github.io
-  - name: '🇨🇦 CA #0015'
+  - name: '🇩🇪 DE #0054'
+    type: vless
+    server: 193.148.253.75
+    port: 443
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    servername: f0d7aft.nl13.h1clayd.click
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
+      short-id: 8956c57cb4c4f8d2
+    _source: stairnode.com
+  - name: '🇳🇱 NL #0009'
+    cipher: chacha20-ietf-poly1305
+    password: k1dBOmOB4oqi7Ump37a1bQ
+    port: 8080
+    server: 82.38.31.183
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇷🇴 RO #0003'
+    password: None
+    port: 9002
+    server: 193.176.84.39
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0088'
+    type: vmess
+    server: 188.114.99.137
+    port: 443
+    uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+    cipher: auto
+    alterId: 0
+    tls: true
+    servername: guanwang.awsno.com
+    sni: guanwang.awsno.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /hls/cctv5phd.m3u8
+      headers:
+        Host: guanwang.awsno.com
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0017'
+    type: ss
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇷🇴 RO #0002'
+    password: None
+    port: 9002
+    server: 193.176.84.27
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0148'
+    type: vless
+    server: 172.64.152.19
+    port: 443
+    uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+    skip-cert-verify: true
+    udp: true
+    tls: true
+    network: ws
+    servername: jp3.yohototo.top
+    ws-opts:
+      path: /tyxyws
+      headers:
+        host: jp3.yohototo.top
+    _source: clashnodev2ray.github.io
+  - name: '🇱🇺 LU #0001'
+    port: 443
+    server: 185.221.132.242
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0118'
+    type: vless
+    server: c2a3fcg.de27.hopnode.icu
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: c2a3fcg.de27.hopnode.icu
+    sni: c2a3fcg.de27.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+      short-id: 54a479e84023e8c0
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7b9452553f64
+    _source: nodeclash.com
+  - name: '🇯🇵 JP #0024'
+    type: ss
+    server: 47.74.9.21
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    _source: clashnodev2ray.github.io
+  - name: '🇷🇴 RO #0001'
+    password: 'null'
+    port: 9002
+    server: 193.176.84.33
+    skip-cert-verify: true
+    sni: 193.176.84.33
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    username: 'null'
+    udp: true
+    _source: clashnode.cc
+  - name: '🇳🇪 NE #0020'
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    udp: true
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    sni: 6d0d3ct.se5.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+    _source: mibei77.com
+  - name: '🇺🇸 US #0069'
+    alterId: 0
+    cipher: auto
+    network: raw
+    port: 1270
+    server: 38.22.17.197
+    skip-cert-verify: false
+    sub_tag: A004-260618
+    tls: true
+    type: vmess
+    udp: true
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    xudp: true
+    packet-encoding: xudp
+    servername: xmfhlpy.com
+    _source: clashnode.cc
+  - name: '🇨🇦 CA #0019'
     type: vless
     server: saas.sin.fan
     port: 443
@@ -1201,48 +676,61 @@ proxies:
       headers:
         host: v2n6.11676767.xyz
     _source: clashnodev2ray.github.io
-  - name: '🇩🇪 DE #0021'
-    alterId: '0'
-    cipher: auto
-    network: tcp
-    port: 1270
-    server: 193.108.119.87
-    skip-cert-verify: false
-    sub_tag: K001-260618
-    tls: true
-    type: vmess
+  - name: '🇯🇵 JP #0077'
+    type: ss
+    server: 47.245.32.129
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    _source: clashnodev2ray.github.io
+  - name: '🇩🇪 DE #0068'
+    type: ss
+    server: 47.254.148.169
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
     udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    tls: false
+    skip-cert-verify: false
+    _source: mibei77.com
+  - name: '🇨🇦 CA #0009'
+    client-fingerprint: chrome
+    network: ws
+    port: 2096
+    server: saas.sin.fan
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+    ws-opts:
+      headers:
+        Host: vp9.1145678.xyz
+        User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+          like Gecko) Chrome/67.0.3396.99 Safari/537.36
+      path: /thread/list
     xudp: true
     packet-encoding: xudp
-    servername: xmfhlpy.com
+    servername: vp9.1145678.xyz
     _source: clashnode.cc
-  - name: '🇯🇵 JP #0070'
+  - name: '🇯🇵 JP #0097'
     type: ss
-    server: 8.209.245.25
+    server: 47.91.15.175
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     _source: clashnodev2ray.github.io
-  - name: '🇮🇹 IT #0112'
+  - name: '🇯🇵 JP #0058'
     type: ss
-    server: 202.50.253.72
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-    _source: stairnode.com
-  - name: '🇯🇵 JP #0038'
-    type: ss
-    server: 47.91.18.202
+    server: 8.211.132.94
     port: 5555
     cipher: aes-256-gcm
     password: '123456'
     _source: clashnodev2ray.github.io
-  - name: '🇳🇱 NL #0011'
+  - name: '🇮🇱 IL #0001'
     password: None
     port: 443
-    server: 5.2.73.112
+    server: 62.90.77.30
     skip-cert-verify: true
     sub_tag: K001-260618
     tls: true
@@ -1250,7 +738,220 @@ proxies:
     username: ''
     udp: true
     _source: clashnode.cc
-  - name: '🇺🇸 US #0065'
+  - name: '🇳🇱 NL #0012'
+    cipher: aes-128-cfb
+    password: shadowsocks
+    port: 443
+    server: 109.201.152.181
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇯🇵 JP #0036'
+    type: ss
+    server: 47.91.18.202
+    port: 5555
+    cipher: aes-256-gcm
+    password: '123456'
+    _source: clashnodev2ray.github.io
+  - name: '🇮🇹 IT #0016'
+    type: ss
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇸🇪 SE #0008'
+    type: vless
+    server: 88.216.130.52
+    port: 443
+    udp: true
+    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+    tls: true
+    servername: cloud.on3ok.com
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: shReJB9qcFJwR2jR0CElV3nrLVsxbi6DCQhA2nBLN3Q
+      short-id: d1a124bd123d6fd6
+    network: grpc
+    grpc-opts:
+      grpc-service-name: api.v1.StreamService
+    _source: wanzhuanmi.com
+  - name: '🇩🇪 DE #0040'
+    type: ss
+    server: 47.254.167.157
+    port: 443
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    _source: clashnodev2ray.github.io
+  - name: '🇺🇸 US #0075'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 172.111.36.123
+    sub_tag: M003-260806
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0079'
+    port: 443
+    server: 38.247.141.135
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0068'
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 185.215.132.9
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇭🇷 HR #0001'
+    type: vless
+    server: 45.95.169.31
+    port: 443
+    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+    udp: true
+    tls: true
+    servername: cloud-3ijg.sagereef.org
+    sni: cloud-3ijg.sagereef.org
+    skip-cert-verify: false
+    alpn:
+    - h2
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-service-name: mobile.api.Event
+    _source: mibei77.com
+  - name: '🇮🇹 IT #0008'
+    type: ss
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇩🇪 DE #0022'
+    password: e4b72b531a2d10900519
+    port: 443
+    server: 167.172.172.190
+    skip-cert-verify: true
+    sni: a7acacbe.acsnet.co
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    username: testuser1
+    udp: true
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0106'
+    type: vless
+    server: db66aft.ch1.h1clayd.click
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    udp: true
+    tls: true
+    servername: db66aft.ch1.h1clayd.click
+    sni: db66aft.ch1.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
+      short-id: 8e80a263986b5eac
+    _source: nodeclash.com
+  - name: '🇮🇹 IT #0086'
+    type: ss
+    server: 202.50.253.99
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    _source: clashnodev2ray.github.io
+  - name: '🇬🇧 GB #0014'
+    cipher: rc4-md5
+    password: 14fFPrbezE3HDZzsMOr6
+    port: 8080
+    server: 98.98.207.163
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0002'
+    type: ss
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0073'
+    alterId: '0'
+    cipher: auto
+    network: tcp
+    port: 18000
+    server: 67.220.85.46
+    skip-cert-verify: false
+    sub_tag: S004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: community.fastly.steamstatic.com
+    _source: clashnode.cc
+  - name: '🇳🇬 NG #0010'
+    type: vless
+    server: 196.196.149.4
+    port: 443
+    udp: true
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    tls: true
+    servername: ec5a2bg.es2.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8
+      short-id: 5bdc33e6167b1475
+    network: grpc
+    grpc-opts:
+      grpc-service-name: fbff9296e4c2
+    _source: stairnode.com
+  - name: '🇺🇸 US #0066'
+    alterId: 0
+    cipher: auto
+    network: tcp
+    port: 18000
+    server: 84.17.41.2
+    skip-cert-verify: false
+    sub_tag: A004-260618
+    tls: false
+    type: vmess
+    udp: true
+    uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+    xudp: true
+    packet-encoding: xudp
+    servername: vmess.lbw666.dpdns.org
+    _source: clashnode.cc
+  - name: '🇮🇹 IT #0022'
+    type: ss
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+    _source: clashnode.cc
+  - name: '🇺🇸 US #0062'
     network: ws
     port: 80
     server: 170.114.45.6
@@ -1267,28 +968,72 @@ proxies:
     xudp: true
     packet-encoding: xudp
     _source: clashnode.cc
-  - name: '🇨🇭 CH #0001'
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 23.166.88.127
-    sub_tag: M003-260806
+  - name: '🇱🇻 LV #0002'
+    cipher: aes-256-cfb
+    password: kSPmvwdFzGMMW5pY
+    port: 9007
+    server: 185.135.86.175
+    sub_tag: X001-260618
     type: ss
     udp: true
     _source: clashnode.cc
-  - name: '🇩🇪 DE #0072'
+  - name: '🇳🇱 NL #0039'
     type: vless
-    server: 185.134.203.106
+    server: 13.141.36.164
     port: 443
-    uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
-    flow: xtls-rprx-vision
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
     udp: true
     tls: true
-    servername: 1.3.3.7
-    sni: 1.3.3.7
+    servername: ea3933t.fi1.h1clayd.click
+    sni: ea3933t.fi1.h1clayd.click
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-      short-id: db04ce8bdb8900f1
+      public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+      short-id: 8bb8b79f1b956c75
     _source: mibei77.com
+  - name: '🇳🇱 NL #0022'
+    type: vless
+    server: 13.141.51.162
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    udp: true
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    sni: 55661dt.nl9.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+    _source: nodeclash.com
+  - name: '🇫🇮 FI #0003'
+    type: vless
+    server: 164.5.225.125
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    udp: true
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    sni: 55661dt.nl9.hopnode.icu
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+    _source: nodeclash.com
+  - name: '🇳🇪 NE #0001'
+    type: vless
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+    _source: clashnode.cc
